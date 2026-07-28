@@ -1,0 +1,20 @@
+[
+  {
+    "id": 1,
+    "name": "PortfolioFer",
+    "description": "Portfólio full-stack desenvolvido com ASP.NET Core, PostgreSQL e uma interface responsiva focada em apresentar projetos e evolução profissional.",
+    "githubUrl": "https://github.com/FerTheDev/Portfolio",
+    "techStack": [
+      "C#",
+      ".NET 8",
+      "PostgreSQL",
+      "HTML",
+      "CSS",
+      "JavaScript"
+    ],
+    "imageUrl": null,
+    "liveUrl": null,
+    "featured": true,
+    "displayOrder": 1
+  }
+]

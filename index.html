@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Portfólio de Fernanda Krokoscz, desenvolvedora back-end .NET especializada em C#, ASP.NET Core e PostgreSQL.">
+    <meta name="theme-color" content="#07111f">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:title" content="Fernanda Krokoscz | Desenvolvedora Back-end .NET">
+    <meta property="og:description" content="APIs e aplicações web construídas com C#, ASP.NET Core e PostgreSQL.">
+    <meta property="og:image" content="./images/profile.jpeg">
+    <title>Fernanda Krokoscz | Desenvolvedora Back-end .NET</title>
+    <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./css/site.css">
+    <script src="./js/site.js" defer></script>
+</head>
+<body>
+    <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a class="brand" href="#inicio" aria-label="Ir para o início">
+                <span class="brand-mark" aria-hidden="true">FK</span>
+                <span>Fernanda Krokoscz</span>
+            </a>
+            <nav aria-label="Navegação principal">
+                <ul class="nav-list">
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#tecnologias">Tecnologias</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="conteudo">
+        <section class="hero" id="inicio" aria-labelledby="hero-title">
+            <div class="container hero-grid">
+                <div class="hero-copy">
+                    <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Aberta a oportunidades</p>
+                    <h1 id="hero-title">Desenvolvedora <span>Back-end .NET</span></h1>
+                    <p class="hero-lead">Transformo aprendizado em software: APIs organizadas, dados bem modelados e interfaces que resolvem problemas reais.</p>
+                    <div class="hero-actions">
+                        <a class="button button-primary" href="#projetos">Conhecer projetos</a>
+                        <a class="button button-secondary js-github-link" href="https://github.com/FerTheDev" target="_blank" rel="noopener noreferrer">
+                            GitHub <span aria-hidden="true">↗</span>
+                        </a>
+                    </div>
+                    <ul class="hero-highlights" aria-label="Principais competências">
+                        <li><strong>C#</strong><span>linguagem principal</span></li>
+                        <li><strong>.NET 8</strong><span>APIs modernas</span></li>
+                        <li><strong>PostgreSQL</strong><span>dados relacionais</span></li>
+                    </ul>
+                </div>
+
+                <div class="portrait-wrap">
+                    <div class="portrait-glow" aria-hidden="true"></div>
+                    <figure class="portrait-card">
+                        <img src="./images/profile.jpeg" width="745" height="1600" alt="Fernanda Krokoscz, desenvolvedora de software" fetchpriority="high">
+                        <figcaption>
+                            <span class="portrait-status" aria-hidden="true"></span>
+                            <span><strong>Fernanda Krokoscz</strong>Curitiba, Brasil</span>
+                        </figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="sobre" aria-labelledby="about-title">
+            <div class="container about-grid">
+                <div>
+                    <p class="section-kicker">Sobre mim</p>
+                    <h2 id="about-title">Curiosidade que virou <span>código</span></h2>
+                </div>
+                <div class="about-copy">
+                    <p>Sou desenvolvedora de software com foco em back-end e no ecossistema .NET. Tenho construído projetos completos para aprofundar arquitetura de APIs, persistência de dados e integração com interfaces web.</p>
+                    <p>Valorizo código claro, responsabilidade bem definida e evolução contínua. Cada projeto é uma oportunidade de transformar teoria em uma solução funcional e bem apresentada.</p>
+                    <a class="text-link js-github-link" href="https://github.com/FerTheDev" target="_blank" rel="noopener noreferrer">Acompanhe minha evolução no GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section section-surface" id="projetos" aria-labelledby="projects-title">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-kicker">Projetos selecionados</p>
+                        <h2 id="projects-title">Do problema à <span>solução</span></h2>
+                    </div>
+                    <p>Projetos que mostram meu processo de aprendizado, decisões técnicas e capacidade de entregar experiências completas.</p>
+                </div>
+
+                <div id="projects-status" class="projects-status" role="status" aria-live="polite">
+                    <span class="spinner" aria-hidden="true"></span>
+                    <span>Carregando projetos...</span>
+                </div>
+                <div id="projects-grid" class="projects-grid" hidden></div>
+            </div>
+        </section>
+
+        <section class="section" id="tecnologias" aria-labelledby="skills-title">
+            <div class="container skills-layout">
+                <div class="skills-intro">
+                    <p class="section-kicker">Tecnologias</p>
+                    <h2 id="skills-title">Ferramentas para construir com <span>qualidade</span></h2>
+                    <p>Uma base voltada ao desenvolvimento back-end, complementada pelo necessário para criar, testar e entregar aplicações web completas.</p>
+                </div>
+                <div class="skill-groups">
+                    <article class="skill-group">
+                        <span class="skill-number" aria-hidden="true">01</span>
+                        <div><h3>Back-end</h3><ul><li>C#</li><li>.NET 8</li><li>ASP.NET Core</li><li>REST APIs</li></ul></div>
+                    </article>
+                    <article class="skill-group">
+                        <span class="skill-number" aria-hidden="true">02</span>
+                        <div><h3>Dados</h3><ul><li>PostgreSQL</li><li>Entity Framework Core</li><li>Migrations</li><li>Modelagem relacional</li></ul></div>
+                    </article>
+                    <article class="skill-group">
+                        <span class="skill-number" aria-hidden="true">03</span>
+                        <div><h3>Web &amp; entrega</h3><ul><li>HTML semântico</li><li>CSS responsivo</li><li>JavaScript</li><li>Git &amp; Docker</li></ul></div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact-section" id="contato" aria-labelledby="contact-title">
+            <div class="container contact-card">
+                <div>
+                    <p class="section-kicker">Vamos conversar?</p>
+                    <h2 id="contact-title">Busco minha próxima oportunidade para <span>crescer e contribuir.</span></h2>
+                </div>
+                <p>Se você procura uma desenvolvedora dedicada, curiosa e comprometida com boas práticas, conheça meu trabalho e entre em contato.</p>
+                <div class="contact-actions">
+                    <a class="button button-primary js-github-link" href="https://github.com/FerTheDev" target="_blank" rel="noopener noreferrer">Ver GitHub <span aria-hidden="true">↗</span></a>
+                    <a id="linkedin-link" class="button button-secondary" href="https://www.linkedin.com/in/fernanda-krokoscz-b96aba376/" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>© <span id="current-year"></span> Fernanda Krokoscz</p>
+            <p>Desenvolvido com C#, .NET e muita curiosidade.</p>
+        </div>
+    </footer>
+</body>
+</html>
