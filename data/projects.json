@@ -2,19 +2,45 @@
   {
     "id": 1,
     "name": "PortfolioFer",
-    "description": "Portfólio full-stack desenvolvido com ASP.NET Core, PostgreSQL e uma interface responsiva focada em apresentar projetos e evolução profissional.",
+    "description": "Portfólio full-stack desenvolvido com ASP.NET Core, PostgreSQL e uma interface responsiva para apresentar projetos, estudos e evolução profissional.",
     "githubUrl": "https://github.com/FerTheDev/Portfolio",
-    "techStack": [
-      "C#",
-      ".NET 8",
-      "PostgreSQL",
-      "HTML",
-      "CSS",
-      "JavaScript"
-    ],
+    "techStack": ["C#", ".NET 8", "PostgreSQL", "HTML", "CSS", "JavaScript"],
     "imageUrl": null,
-    "liveUrl": null,
+    "liveUrl": "https://ferthedev.github.io/Portfolio/",
     "featured": true,
     "displayOrder": 1
+  },
+  {
+    "id": 2,
+    "name": "Profile React",
+    "description": "Recriação do perfil pessoal em React, usando componentes, props, listas com map e uma rota dedicada para praticar componentização.",
+    "githubUrl": "https://github.com/FerTheDev/Portfolio",
+    "techStack": ["React", "JavaScript", "CSS", "Componentes", "Props"],
+    "imageUrl": null,
+    "liveUrl": "https://ferthedev.github.io/Portfolio/profiles/fer/",
+    "featured": true,
+    "displayOrder": 2
+  },
+  {
+    "id": 3,
+    "name": "Portfolio API",
+    "description": "Backend em ASP.NET Core organizado por features, com controllers, services, repositories e endpoints para projetos e perfil.",
+    "githubUrl": "https://github.com/FerTheDev/Portfolio",
+    "techStack": ["ASP.NET Core", "C#", "REST APIs", "DTOs", "Repository Pattern"],
+    "imageUrl": null,
+    "liveUrl": null,
+    "featured": false,
+    "displayOrder": 3
+  },
+  {
+    "id": 4,
+    "name": "Camada de Dados",
+    "description": "Estrutura de persistência com Entity Framework Core, migrations, seed data e PostgreSQL para sustentar o portfólio como aplicação real.",
+    "githubUrl": "https://github.com/FerTheDev/Portfolio",
+    "techStack": ["PostgreSQL", "Entity Framework Core", "Migrations", "Seed Data"],
+    "imageUrl": null,
+    "liveUrl": null,
+    "featured": false,
+    "displayOrder": 4
   }
 ]

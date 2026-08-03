@@ -3,14 +3,14 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <meta name="description" content="Portfólio de Fernanda Krokoscz, desenvolvedora back-end .NET especializada em C#, ASP.NET Core e PostgreSQL.">
+    <meta name="description" content="Portfólio de Fernanda Krokoscz, desenvolvedora back-end .NET com projetos, estudos e evolução técnica.">
     <meta name="theme-color" content="#07111f">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="pt_BR">
-    <meta property="og:title" content="Fernanda Krokoscz | Desenvolvedora Back-end .NET">
-    <meta property="og:description" content="APIs e aplicações web construídas com C#, ASP.NET Core e PostgreSQL.">
+    <meta property="og:title" content="Fernanda Krokoscz | Portfólio .NET">
+    <meta property="og:description" content="Projetos, estudos e aplicações web construídas com C#, ASP.NET Core, PostgreSQL e front-end responsivo.">
     <meta property="og:image" content="./images/profile.jpeg">
-    <title>Fernanda Krokoscz | Desenvolvedora Back-end .NET</title>
+    <title>Fernanda Krokoscz | Portfólio .NET</title>
     <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
     <link rel="stylesheet" href="./css/site.css">
     <script src="./js/site.js" defer></script>
@@ -28,7 +28,7 @@
                 <ul class="nav-list">
                     <li><a href="#sobre">Sobre</a></li>
                     <li><a href="#projetos">Projetos</a></li>
-                    <li><a href="#tecnologias">Tecnologias</a></li>
+                    <li><a href="#estudos">Estudos</a></li>
                     <li><a href="#contato">Contato</a></li>
                 </ul>
             </nav>
@@ -40,18 +40,16 @@
             <div class="container hero-grid">
                 <div class="hero-copy">
                     <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> Aberta a oportunidades</p>
-                    <h1 id="hero-title">Desenvolvedora <span>Back-end .NET</span></h1>
-                    <p class="hero-lead">Transformo aprendizado em software: APIs organizadas, dados bem modelados e interfaces que resolvem problemas reais.</p>
+                    <h1 id="hero-title">Portfólio de <span>desenvolvimento .NET</span></h1>
+                    <p class="hero-lead">Projetos, estudos e decisões técnicas que mostram minha evolução construindo APIs, dados bem modelados e interfaces responsivas.</p>
                     <div class="hero-actions">
-                        <a class="button button-primary" href="#projetos">Conhecer projetos</a>
-                        <a class="button button-secondary js-github-link" href="https://github.com/FerTheDev" target="_blank" rel="noopener noreferrer">
-                            GitHub <span aria-hidden="true">↗</span>
-                        </a>
+                        <a class="button button-primary" href="#projetos">Ver projetos</a>
+                        <a class="button button-secondary" href="./profiles/fer/">Ver profile React <span aria-hidden="true">↗</span></a>
                     </div>
-                    <ul class="hero-highlights" aria-label="Principais competências">
-                        <li><strong>C#</strong><span>linguagem principal</span></li>
-                        <li><strong>.NET 8</strong><span>APIs modernas</span></li>
-                        <li><strong>PostgreSQL</strong><span>dados relacionais</span></li>
+                    <ul class="hero-highlights" aria-label="Resumo do portfólio">
+                        <li><strong>API</strong><span>ASP.NET Core</span></li>
+                        <li><strong>Dados</strong><span>PostgreSQL + EF</span></li>
+                        <li><strong>Front</strong><span>HTML, CSS e React</span></li>
                     </ul>
                 </div>
 
@@ -71,13 +69,42 @@
         <section class="section" id="sobre" aria-labelledby="about-title">
             <div class="container about-grid">
                 <div>
-                    <p class="section-kicker">Sobre mim</p>
-                    <h2 id="about-title">Curiosidade que virou <span>código</span></h2>
+                    <p class="section-kicker">Sobre o portfólio</p>
+                    <h2 id="about-title">Um espaço de <span>construção real</span></h2>
                 </div>
                 <div class="about-copy">
-                    <p>Sou desenvolvedora de software com foco em back-end e no ecossistema .NET. Tenho construído projetos completos para aprofundar arquitetura de APIs, persistência de dados e integração com interfaces web.</p>
-                    <p>Valorizo código claro, responsabilidade bem definida e evolução contínua. Cada projeto é uma oportunidade de transformar teoria em uma solução funcional e bem apresentada.</p>
+                    <p>Sou desenvolvedora de software com foco em back-end e no ecossistema .NET. Este portfólio acompanha minha evolução prática: modelagem de dados, APIs, testes, deploy e interfaces que apresentam o trabalho com clareza.</p>
+                    <p>Em vez de ser só uma página de apresentação, ele funciona como um laboratório público. Cada melhoria adiciona uma camada nova de conhecimento e deixa mais visível como eu penso, organizo e entrego software.</p>
                     <a class="text-link js-github-link" href="https://github.com/FerTheDev" target="_blank" rel="noopener noreferrer">Acompanhe minha evolução no GitHub <span aria-hidden="true">↗</span></a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section portfolio-map" aria-labelledby="map-title">
+            <div class="container">
+                <div class="section-heading">
+                    <div>
+                        <p class="section-kicker">O que você encontra aqui</p>
+                        <h2 id="map-title">Mais que uma página de <span>perfil</span></h2>
+                    </div>
+                    <p>O profile React é uma recriação compacta da apresentação pessoal. O portfólio principal mostra contexto, decisões, estudos e entregas.</p>
+                </div>
+                <div class="portfolio-cards">
+                    <article class="info-card">
+                        <span>01</span>
+                        <h3>Projetos</h3>
+                        <p>Aplicações e módulos que demonstram API, banco de dados, front-end e deploy.</p>
+                    </article>
+                    <article class="info-card">
+                        <span>02</span>
+                        <h3>Estudos</h3>
+                        <p>Temas em evolução, com foco em .NET, arquitetura, testes e fundamentos web.</p>
+                    </article>
+                    <article class="info-card">
+                        <span>03</span>
+                        <h3>Processo</h3>
+                        <p>Como transformo requisitos em código: organização, validação e melhoria contínua.</p>
+                    </article>
                 </div>
             </div>
         </section>
@@ -89,7 +116,7 @@
                         <p class="section-kicker">Projetos selecionados</p>
                         <h2 id="projects-title">Do problema à <span>solução</span></h2>
                     </div>
-                    <p>Projetos que mostram meu processo de aprendizado, decisões técnicas e capacidade de entregar experiências completas.</p>
+                    <p>Projetos que mostram aprendizado aplicado, decisões técnicas e capacidade de entregar experiências completas.</p>
                 </div>
 
                 <div id="projects-status" class="projects-status" role="status" aria-live="polite">
@@ -118,9 +145,56 @@
                     </article>
                     <article class="skill-group">
                         <span class="skill-number" aria-hidden="true">03</span>
-                        <div><h3>Web &amp; entrega</h3><ul><li>HTML semântico</li><li>CSS responsivo</li><li>JavaScript</li><li>Git &amp; Docker</li></ul></div>
+                        <div><h3>Web & entrega</h3><ul><li>HTML semântico</li><li>CSS responsivo</li><li>JavaScript</li><li>Git & Docker</li></ul></div>
                     </article>
                 </div>
+            </div>
+        </section>
+
+        <section class="section section-surface" id="estudos" aria-labelledby="studies-title">
+            <div class="container studies-layout">
+                <div class="studies-intro">
+                    <p class="section-kicker">Estudos em andamento</p>
+                    <h2 id="studies-title">Aprendizado com <span>direção</span></h2>
+                    <p>Tenho estudado construindo, testando e publicando pequenas entregas. A ideia é aprender com código real, não só com exemplos isolados.</p>
+                </div>
+                <div class="study-timeline">
+                    <article class="study-item">
+                        <span>Agora</span>
+                        <h3>ASP.NET Core e APIs REST</h3>
+                        <p>Controllers, services, repositories, DTOs, respostas padronizadas e organização por features.</p>
+                    </article>
+                    <article class="study-item">
+                        <span>Dados</span>
+                        <h3>PostgreSQL e Entity Framework Core</h3>
+                        <p>Modelagem relacional, migrations, seed data e consultas mais previsíveis para aplicações reais.</p>
+                    </article>
+                    <article class="study-item">
+                        <span>Qualidade</span>
+                        <h3>Testes e validação</h3>
+                        <p>Testes automatizados, build confiável e cuidado para que cada mudança seja verificável.</p>
+                    </article>
+                    <article class="study-item">
+                        <span>Front-end</span>
+                        <h3>React e componentização</h3>
+                        <p>Componentes, props, listas com map, rotas e interfaces responsivas conectadas ao conteúdo do portfólio.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section next-section" aria-labelledby="next-title">
+            <div class="container next-grid">
+                <div>
+                    <p class="section-kicker">Próximos passos</p>
+                    <h2 id="next-title">O que vem na <span>sequência</span></h2>
+                </div>
+                <ul class="next-list">
+                    <li>Adicionar screenshots reais dos projetos.</li>
+                    <li>Publicar páginas de detalhe para cada projeto.</li>
+                    <li>Melhorar cobertura de testes e documentação técnica.</li>
+                    <li>Conectar o portfólio a dados do backend em produção.</li>
+                </ul>
             </div>
         </section>
 
