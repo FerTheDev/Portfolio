@@ -21,7 +21,10 @@ function safeUrl(value, allowRelative = false) {
 }
 
 async function fetchJson(url) {
-    const response = await fetch(url, { headers: { Accept: "application/json" } });
+    const response = await fetch(url, {
+        cache: "no-store",
+        headers: { Accept: "application/json" }
+    });
 
     if (!response.ok) {
         throw new Error(`Request failed with status ${response.status}`);
@@ -41,7 +44,7 @@ async function fetchProjects() {
         }
     }
 
-    return fetchJson("./data/projects.json");
+    return fetchJson("./data/projects.json?v=20260810-miniapps");
 }
 
 function createExternalLink(label, href, className = "project-link") {
