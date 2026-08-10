@@ -582,6 +582,18 @@ body::before {
     max-width: 900px;
 }
 
+.hero .portfolio-panel {
+    display: none;
+}
+
+.technical-overview {
+    padding-block: 0 clamp(72px, 8vw, 118px);
+}
+
+.technical-overview .portfolio-panel {
+    margin-top: clamp(18px, 3vw, 42px);
+}
+
 h1 {
     max-width: 820px;
     font-size: clamp(3rem, 6vw, 5.8rem);
