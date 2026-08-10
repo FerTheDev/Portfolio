@@ -12,7 +12,27 @@
     <meta property="og:image" content="./images/profile.jpeg">
     <title>Fernanda Krokoscz | Portfólio .NET</title>
     <link rel="icon" href="./images/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="./css/site.css">
+    <link rel="stylesheet" href="./css/site.css?v=20260810-hero-fix">
+    <style>
+        .hero-grid {
+            display: flex !important;
+            flex-direction: column !important;
+            align-items: stretch !important;
+        }
+
+        .hero-copy {
+            position: relative;
+            z-index: 2;
+            max-width: 900px;
+        }
+
+        .portfolio-panel {
+            position: relative;
+            z-index: 1;
+            width: 100% !important;
+            max-width: 980px;
+        }
+    </style>
     <script src="./js/site.js" defer></script>
 </head>
 <body>
